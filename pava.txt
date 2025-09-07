@@ -1,0 +1,554 @@
+Q1. Even / Odd (Easy)
+Write a program to check whether a number is Even or Odd.
+import java.util.Scanner;
+import java.util.*;
+import java.util.Arrays;
+class week{
+    public static void main(String args[]){
+      Scanner pava=new Scanner(System.in);
+       //int n=pava.nextInt();
+      // for(int i=1;i<=n;i++)
+        {
+        int a=pava.nextInt();
+        if(a%2==0)
+        {
+            System.out.println("even");
+        }
+        else{
+            System.out.println("odd ");
+        }
+    }
+}
+2.Q2. Positive / Negative (Easy)
+Write a program to check whether a number is Positive, Negative, or Zero.
+Input format :
+The input consists of an integer.
+Output format :
+The output prints whether the number is "Positive", "Negative" or "Zero".
+ Ans.import java.util.Scanner;
+import java.util.*;
+import java.util.Arrays;
+class week{
+    public static void main(String args[]){
+    Scanner pava=new Scanner(System.in);
+    int n=pava.nextInt();
+    if(n>0){
+    System.out.println("positive");
+   }
+   else if(n<0){
+    System.out.println("negative");
+   }
+   else{
+    System.out.println("zero");
+   }
+}
+}
+Q3. Divisible by 3 and 5 (Easy)
+Check whether the given number is divisible by both 3 and 5.
+Input format :
+The input consists of an integer.
+Output format :
+The output prints "Yes" if divisible, otherwise "No"
+ Ans.import java.util.Scanner;
+import java.util.*;
+import java.util.Arrays;
+class week{
+    public static void main(String args[]){
+    Scanner pava=new Scanner(System.in);
+    int n=pava.nextInt();
+    if(n%3==0 && n%5==0){
+    System.out.println("YES");
+  }
+    else{
+        System.out.println("No");
+    }
+}
+}
+Q4. Convert Days into Years, Months, Days (Medium)
+Convert the given number of days into completed years, months, and remaining days. Assume 1
+year = 365 days, 1 month = 30 days.
+ Ans..import java.util.Scanner;
+import java.util.*;
+import java.util.Arrays;
+class week{
+    public static void main(String args[]){
+    Scanner pava=new Scanner(System.in);
+    int n=pava.nextInt();
+    int tem=n;
+    int a=n;
+    n=n/365;
+    System.out.println("year:"+n);
+    tem=(tem%365)%10;
+    System.out.println("days:"+tem);
+     a=(a%365)/30;
+    System.out.println("month:"+a);
+}
+}
+5.Mileage Remuneration Calculator (Medium)
+Write a program that calculates mileage remuneration for a salesperson at a rate of Rs.25 per mile.
+Ans..import java.util.Scanner;
+import java.util.*;
+import java.util.Arrays;
+class week{
+    public static void main(String args[]){
+    Scanner pava=new Scanner(System.in);
+    System.out.println("enter the begining odometer reading");
+    double n=pava.nextDouble();
+    System.out.println("enter the ending odometer reading");
+    double m=pava.nextDouble();
+    double a=m-n;
+    double r=a*25;
+    System.out.printf("%.2f %.2f",a,r);
+}
+}
+6. Max & Min of 2 Numbers (Easy)
+Find the maximum and minimum of two numbers.
+Ans..import java.util.Scanner;
+import java.util.*;
+import java.util.Arrays;
+class week{
+    public static void main(String args[]){
+    Scanner pava=new Scanner(System.in);
+    int n=pava.nextInt();
+    int a=pava.nextInt();
+    if(n>a){
+        System.out.println(n +":max"+" " +a +":min");
+    }
+    else{
+         System.out.println(a +":max"+" "+n +":min");
+    }
+    }
+}
+Q7. Max of 3 Numbers (Easy)
+Find the maximum of three numbers.
+Ans..import java.util.Scanner;
+     import java.util.*;
+     import java.util.Arrays;
+     class week{
+     public static void main(String args[]){
+     Scanner pava=new Scanner(System.in);
+     int n=pava.nextInt();
+     int o=pava.nextInt();
+     int p=pava.nextInt();
+    if(n>o && n>p){
+      System.out.println("max:"+n);
+      }
+    else if(o>n && o>p){
+        System.out.println("max:"+o);
+    }
+    else{
+        System.out.println("max:"+p);
+    }
+}
+}
+Q8. Customer Grouping (Medium)
+Customers are grouped according to age and gender.
+Group 1: Males under 25 years old
+Group 2: Females under 25 years old
+Group 3: Males between 25 - 45 years old
+Group 4: Females between 25 - 45 years old
+Group 5: All people over 45 years old.
+Note : Gender code for a male is 1 and for female is 2. Display Invalid if user enters other gender
+codes.
+ ans..import java.util.Scanner;
+     import java.util.*;
+     import java.util.Arrays;
+     class week{
+     public static void main(String args[]){
+     Scanner pava=new Scanner(System.in);
+     System.out.println("Enter 1 if you are male and 2 for female:");
+     int n=pava.nextInt();
+     int m=pava.nextInt();
+   if(n<25 && m==1){
+      System.out.println("Group1");
+   }
+   else if(n<25 && m==2){
+      System.out.println("Group2");
+   }
+   else if(n>=25&&n<=45 && m==1){
+      System.out.println("Group3");
+   }
+   else if(n>=25&&n<=45 && m==2){
+      System.out.println("Group4");
+   }
+   else if(n>45&& m==1||m==2){
+      System.out.println("Group5");
+   }
+   else{
+    System.out.println("Enter the correct choice");
+   }
+}
+}
+Q9. SBI Credit Card Eligibility (Hard)
+Check eligibility for SBI Credit Cards based on criteria:
+- Primary applicant age: 21 to 60 years
+- Add-on card applicant age: above 18 years
+- Employment type: Salaried(1), Self-employed(2), Student(3), Retired pensioner(4)
+- Income: up to Rs.3 lakh per year
+    ans..import java.util.Scanner;
+         import java.util.*;
+         import java.util.Arrays;
+  class week{
+    public static void main(String args[]){
+   Scanner pava=new Scanner(System.in);
+   System.out.println("Enter the  Primary applicant age:");
+   int n=pava.nextInt();
+   System.out.println("Enter the Add-on card applicant age:");
+   int m=pava.nextInt();
+   System.out.println("Enter the Employment type: Salaried(1), Self-employed(2), Student(3), Retired pensioner(4)");
+   int o= pava.nextInt();
+   System.out.println(" Enter the income per year:");
+   int p=pava.nextInt();
+   if(n>=21&&n<=60 && m<18 && (o==1||o==2||o==3||o==4) && p<=300000){
+    System.out.println("Eligible");
+   }
+   else{
+    System.out.println(" Not Eligible");
+   }
+}
+}
+Q10. Triangle Shape (Easy)
+Check whether a triangle is Equilateral, Isosceles, or Scalene.
+   ans..import java.util.Scanner;
+     import java.util.*;
+     import java.util.Arrays;
+  class week{
+    public static void main(String args[]){
+   Scanner pava=new Scanner(System.in);
+   System.out.println("Enter the 3 side length of triangle");
+  int a=pava.nextInt();
+  int b=pava.nextInt();
+  int c=pava.nextInt();
+  if(a==b&&b==c){
+    System.out.println("Equilateral triangle");
+  }
+  else if(a==b||a==c||b==c){
+    System.out.println("Isolated triangle");
+  }
+  else{
+    System.out.println("Scalene triangle");
+  }
+}
+}
+Q11. Descending Order of 4 Numbers (Easy)
+Arrange four numbers in descending order.
+Ans     import java.util.Scanner;
+        import java.util.*;
+        import java.util.Arrays;
+  class week{
+    public static void main(String args[]){
+     Scanner pava=new Scanner(System.in);
+     int[]arr=new int[4];
+     for(int i=0;i<n;i++){
+     arr[i]=pava.nextInt();
+ }
+   Arrays.sort(arr);
+   for(int i=arr.length-1;i>=0;i--){
+   System.out.print(arr[i]+" ");
+ }
+}
+}
+Q12.Determine whether the given character is an alphabet, a digit, or a special character.
+Ans.  import java.util.Scanner;
+      import java.util.*;
+      import java.util.Arrays;
+      class week{
+       public static void main(String args[]){
+        Scanner pava=new Scanner(System.in);
+        char ch=pava.next().charAt(0);
+       if(ch>='A'&& ch<='Z'|| ch>='a'&& ch<='z'){
+       System.out.println("Alphapet");
+       }
+else if(ch>='0'&& ch<='9'){
+  System.out.println("Digit");
+}
+else{
+    System.out.println("Special character");
+}
+}
+}
+Q13.Even Numbers in Range (Easy)
+Display even numbers between a given range inclusive of both start and end.
+ans..import java.util.Scanner;
+     import java.util.*;
+     import java.util.Arrays;
+  class week{
+   public static void main(String args[]){
+   Scanner pava=new Scanner(System.in);
+   System.out.println("Enter the starting range");
+   int n=pava.nextInt();
+   System.out.println("Enter the ending range");
+   int m=pava.nextInt();
+   for(int i=n;i<=m;i++){
+     if(i%2==0){
+      System.out.print(i+" ");
+  }
+ }
+}
+}
+Q14. Sum of Even Numbers (Easy)
+Find the sum of even numbers between 1 and a given number.
+ ans..import java.util.Scanner;
+      import java.util.*;
+      import java.util.Arrays;
+  class week{
+   public static void main(String args[]){
+   Scanner pava=new Scanner(System.in);
+   int sum=0;
+   int n=pava.nextInt();
+   for(int i=1;i<=n;i++){
+   if(i%2==0){
+     sum=sum+i;
+  }
+}System.out.println(sum);
+}
+}
+Q15. Sum of Odd and Even Numbers (Medium)
+Find the sum of odd and even numbers from 1 to N.
+  ans..import java.util.Scanner;
+       import java.util.*;
+       import java.util.Arrays;
+  class week{
+   public static void main(String args[]){
+   Scanner pava=new Scanner(System.in);
+   int even=0;
+   int odd=0;
+   int n=pava.nextInt();
+for(int i=1;i<=n;i++){
+  if(i%2==0){
+    even=even+i;
+  }
+else{
+  if(i%2!=0)
+  odd=odd+i;
+}
+ }
+ System.out.println(even);
+ System.out.println(odd);
+}
+}
+Q16.Factorial (Medium)
+Find the factorial of a number.
+ans...import java.util.Scanner;
+      import java.util.*;
+     import java.util.Arrays;
+  class week{
+    public static void main(String args[]){
+   Scanner pava=new Scanner(System.in);
+  int n=pava.nextInt();
+ int fact=1;
+ if(n<0){
+  System.out.println("no factorial for negative number");
+ }
+ for(int i=1;i<=n;i++){
+   if(n<0){
+   System.out.println("no factorial for negative number");
+ }
+ else{
+  fact=fact*i;
+ }
+} System.out.println(fact);
+}
+}
+Q17. Print Digits Right to Left (Easy)
+Print digits of a given number from right to left.
+  ans...import java.util.Scanner;
+        import java.util.*;
+        import java.util.Arrays;
+  class week{
+   public static void main(String args[]){
+   Scanner pava=new Scanner(System.in);
+   int num=pava.nextInt();
+   int digit=0;
+   while (num>0) {
+   digit = num % 10;
+   System.out.print(digit+" ");
+   num = num / 10;
+}
+}
+}
+Q18.Sum of Numbers Divisible by 3 or 5 (Medium)
+Accept an integer range and print the sum of numbers that are divisible by either 3 or 5.
+ ans...import java.util.Scanner;
+       import java.util.*;
+       import java.util.Arrays;
+       class week{
+         public static void main(String args[]){
+         Scanner pava=new Scanner(System.in);
+         System.out.println("Enter the starting range");
+         int n=pava.nextInt();
+         System.out.println("Enter the ending range");
+         int m=pava.nextInt();
+         int sum=0;
+         for(int i=n;i<=m;i++){
+         if(i%3==0 || i%5==0){
+         sum=sum+i;
+  }
+}System.out.println(sum);
+}
+}
+Q19.Count Digits (Easy)
+Count the number of digits in a number.
+ans...import java.util.Scanner;
+      import java.util.*;
+      import java.util.Arrays;
+      class week{
+       public static void main(String args[]){
+       Scanner pava=new Scanner(System.in);
+       int num=pava.nextInt();
+       int count=0;
+       while(num!=0){
+       num=num/10;
+       count++;
+}
+System.out.println(count);
+}
+}
+Q20. Sum of Digits (Easy)
+Find the sum of digits of a number.
+ ans...import java.util.Scanner;
+       import java.util.*;
+       import java.util.Arrays;
+  class week{
+    public static void main(String args[]){
+    Scanner pava=new Scanner(System.in);
+    int n=pava.nextInt();
+int sum=0;
+while(n>0){
+  int digit=n%10;
+  sum=sum+digit;
+  n=n/10;
+}System.out.println(sum);
+}
+}
+Q21.. Harshad Number (Medium)
+Check whether the given number is a Harshad Number.
+(A Harshad Number is divisible by the sum of its digits.)
+Ans. import java.util.Scanner;
+     import java.util.*;
+     import java.util.Arrays;
+class week{
+public static void main(String args[]){
+Scanner pava=new Scanner(System.in);
+int n=pava.nextInt();
+int sum=0;
+int a=n;
+while(n!=0){
+  int digit=n%10;
+  sum=sum+digit;
+  n=n/10;
+}
+if(a%sum==0){
+System.out.println("harshad number");
+}
+else{
+  System.out.println(" not harshad number");
+}
+}
+}
+Q22. Perfect Number (Medium)
+Check whether a number is a Perfect Number.
+(A Perfect Number is equal to the sum of its proper divisors.)
+ ans...import java.util.Scanner;
+       import java.util.*;
+       import java.util.Arrays;
+       class week{
+       public static void main(String args[]){
+       Scanner pava=new Scanner(System.in);
+       int n=pava.nextInt();
+int sum=0;
+for(int i=1;i<n;i++){
+  if(n%i==0){
+    sum=sum+i;
+  }
+}
+  if(sum==n){
+    System.out.println("perfect number");
+  }
+  else{
+    System.out.println("not perfect number");
+  }
+}
+}
+Q23. Prime Number (Easy)
+Check whether a number is Prime.
+ans....import java.util.Scanner;
+       import java.util.*;
+       import java.util.Arrays;
+       class week{
+       public static void main(String args[]){
+       Scanner pava=new Scanner(System.in);
+       int n=pava.nextInt();
+       int count=0;
+ if(n>0)
+ for(int i=1;i<=n;i++){
+  if(n%i==0){
+    count++;
+  }
+ }
+ if(count==2){
+  System.out.println("Prime Number");
+ }
+ else{
+  System.out.println("Not Prime Number");
+ }
+}
+}
+Q24. Perfect Square (Easy)
+Check whether a number is a Perfect Square.
+    ans....import java.util.Scanner;
+           import java.util.*;
+           import java.util.Arrays;
+           class week{
+           public static void main(String args[]){
+           Scanner pava=new Scanner(System.in);
+           int n=pava.nextInt();
+           double sqrt=Math.sqrt(n);
+if(sqrt==(int)sqrt){
+             System.out.println("Perfect");
+}
+else{
+  System.out.println("Not Perfect");
+}
+}
+}
+Q25. Fibonacci Series (Easy)
+Print Fibonacci Series up to N terms.
+   ans....import java.util.Scanner;
+           import java.util.*;
+           import java.util.Arrays;
+           class week{
+           public static void main(String args[]){
+           Scanner pava=new Scanner(System.in);
+int first=0;
+int second=1;
+for(int i=1;i<=n;i++){
+  System.out.print(first+" ");
+  int next=first+second;
+   first=second;
+  second=next;
+}
+}
+}
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+    
+
+
+
+
+ 
+
+
+ 
